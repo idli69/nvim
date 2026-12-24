@@ -1,6 +1,6 @@
 # nvim
 
-my neovim 0.12+ config. uses `vim.pack`, `vim.lsp.config`, lazy mason, and maple mono nf.
+my neovim 0.12+ config.
 
 ## install
 
